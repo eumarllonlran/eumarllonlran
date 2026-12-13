@@ -2,52 +2,55 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Cybersecurity+Student;Linux+%C2%B7+Networking+%C2%B7+Python+%C2%B7+Bash;Blue+Team+%E2%86%92+Red+Team+%E2%86%92+Purple+Team" alt="Estudante de Cibersegurança · Linux · Redes · Python · Bash" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Desenvolvedor+Backend+Python+em+forma%C3%A7%C3%A3o;Python+%C2%B7+SQL+%C2%B7+PostgreSQL+%C2%B7+Git;Estudando+FastAPI+e+Django" alt="Desenvolvedor Backend Python em formação · Python · SQL · PostgreSQL · Git" />
 
-**Estudante de Cibersegurança** · Graduando em Engenharia de Software no **UNIPÊ** · João Pessoa, PB, Brasil
+**Desenvolvedor Backend Python em formação** · Estudante de Engenharia de Software na **UNIPÊ** · João Pessoa, PB
 
-<a href="https://www.linkedin.com/in/eumarllonlrn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlrn3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://github.com/eumarllonlrn?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://github.com/eumarllonlran0?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
 
 </div>
 
 ---
 
-### 🛡️ Sobre mim
+### 👨‍💻 Sobre mim
 
-Sou estudante de Engenharia de Software e estou construindo minha carreira em **Cibersegurança**. Estou começando na **Blue Team** (monitoramento de segurança, análise de logs, detecção de ameaças e resposta a incidentes), com o objetivo de atuar em segurança ofensiva (**Red Team**) e, mais adiante, em **Purple Team**.
+Sou estudante de Engenharia de Software e estou construindo minha carreira em **desenvolvimento backend com Python**. Gosto de entender como os dados são organizados, armazenados e entregues pelas aplicações, por isso meus estudos estão focados em Python, bancos de dados relacionais e APIs.
 
-Tenho experiência prática com Linux, linha de comando, fundamentos de redes e criação de scripts em Bash e Python. Essa base sustenta meus estudos em segurança.
+Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. No dia a dia, uso Linux, a linha de comando, Git e GitHub.
 
-### 🧭 Trajetória profissional
-
-| Etapa | Foco | Status |
-| :-- | :-- | :-- |
-| 1. Fundamentos | Redes, Linux, Python e Bash | 🟢 Em andamento |
-| 2. Blue Team | Operações de SOC, SIEM, análise de logs e resposta a incidentes | 🔜 Próxima etapa |
-| 3. Red Team | Testes de intrusão e segurança ofensiva | 🎯 Objetivo de longo prazo |
-| 4. Purple Team | Integração entre ataque e defesa para melhorar a detecção | 🎯 Objetivo de longo prazo |
-
-### 🛠️ Ferramentas e tecnologias
+### 🛠️ Tecnologias
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,python,postgres,git,github,vscode&theme=dark" alt="Linux, Bash, Python, PostgreSQL, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,git,github,linux,bash,vscode&theme=dark" alt="Python, FastAPI, Django, PostgreSQL, Git, GitHub, Linux, Bash, VS Code" />
 </p>
+
+| Área | Tecnologias |
+| :-- | :-- |
+| Linguagem | Python |
+| Frameworks (estudando) | FastAPI · Django |
+| Banco de dados | SQL · PostgreSQL · modelagem de dados (brModelo) |
+| Ferramentas | Git · GitHub · Linux · Bash · VS Code |
+| Também já usei | HTML · CSS · JavaScript |
 
 ### 📂 Projetos
 
 | Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
-| [Home lab de Cibersegurança](https://github.com/eumarllonlrn/cybersecurity-home-lab) | VM isolada com Ubuntu onde pratico fundamentos de Linux e Blue Team (SOC), incluindo configuração do home lab, resolução de problemas, permissões de arquivos e investigação de uma tentativa de brute-force com `auth.log` | Linux · Bash · VirtualBox |
-| **Banco de dados para um sistema de gestão hoteleira** *(acadêmico)* | Projeto completo de banco de dados, com diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
-| [Formulário de contato](https://github.com/eumarllonlrn/college-contact-form) | Página de contato acessível com validação nativa, máscara de telefone e modo escuro automático · [demonstração online](https://eumarllonlrn.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
+| [Formulário de Contato](https://github.com/eumarllonlran0/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlran0.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
 
-Vou publicar aqui mais projetos de segurança e relatos de atividades do home lab à medida que avanço nos estudos de Cibersegurança.
+Em breve, novos projetos de backend com Python (APIs REST com FastAPI e PostgreSQL) serão publicados aqui.
 
-### 📌 Atualmente
+### 📌 Estudando agora
 
-- 📚 Estudo redes, Linux e fundamentos de segurança
-- 🛡️ Estou me preparando para vagas de entrada em SOC, meu primeiro passo em Cibersegurança
-- 🎯 Meu objetivo de longo prazo é atuar com testes de intrusão e Red Team
-- 🤝 Estou aberto a oportunidades de estágio em Cibersegurança e SOC
+- 🐍 Python: orientação a objetos, boas práticas e testes
+- ⚡ APIs REST com FastAPI e primeiros passos com Django
+- 🗄️ SQL e PostgreSQL: consultas, relacionamentos e modelagem
+- 🤝 Aberto a oportunidades de estágio em desenvolvimento backend
+
+### 📫 Contato
+
+- LinkedIn: [linkedin.com/in/eumarllonlran0](https://www.linkedin.com/in/eumarllonlran0/)
+- E-mail: eumarllonlran0@gmail.com
