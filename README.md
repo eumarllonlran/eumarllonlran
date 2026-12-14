@@ -7,8 +7,8 @@
 **Desenvolvedor Backend Python em formação** · Estudante de Engenharia de Software na **UNIPÊ** · João Pessoa, PB
 
 <a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://github.com/eumarllonlran0?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="mailto:eumarllonlran03@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
 
 </div>
 
@@ -39,7 +39,7 @@ Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento d
 | Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
 | **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
-| [Formulário de Contato](https://github.com/eumarllonlran0/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlran0.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
+| [Formulário de Contato](https://github.com/eumarllonlran/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlran.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
 
 Em breve, novos projetos de backend com Python (APIs REST com FastAPI e PostgreSQL) serão publicados aqui.
 
@@ -53,4 +53,4 @@ Em breve, novos projetos de backend com Python (APIs REST com FastAPI e PostgreS
 ### 📫 Contato
 
 - LinkedIn: [linkedin.com/in/eumarllonlran0](https://www.linkedin.com/in/eumarllonlran0/)
-- E-mail: eumarllonlran0@gmail.com
+- E-mail: eumarllonlran03@gmail.com
