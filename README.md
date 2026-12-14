@@ -2,55 +2,55 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Desenvolvedor+Backend+Python+em+forma%C3%A7%C3%A3o;Python+%C2%B7+SQL+%C2%B7+PostgreSQL+%C2%B7+Git;Estudando+FastAPI+e+Django" alt="Desenvolvedor Backend Python em formação · Python · SQL · PostgreSQL · Git" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Aspiring+Python+Backend+Developer;Python+%C2%B7+SQL+%C2%B7+PostgreSQL+%C2%B7+Git;Learning+FastAPI+and+Django" alt="Aspiring Python Backend Developer · Python · SQL · PostgreSQL · Git" />
 
-**Desenvolvedor Backend Python em formação** · Estudante de Engenharia de Software na **UNIPÊ** · João Pessoa, PB
+**Aspiring Python Backend Developer** · Software Engineering student at **UNIPÊ** · João Pessoa, PB, Brazil
 
 <a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran03@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="mailto:eumarllonlran03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 Sobre mim
+### 👨‍💻 About me
 
-Sou estudante de Engenharia de Software e estou construindo minha carreira em **desenvolvimento backend com Python**. Gosto de entender como os dados são organizados, armazenados e entregues pelas aplicações, por isso meus estudos estão focados em Python, bancos de dados relacionais e APIs.
+I'm a Software Engineering student building a career in **backend development with Python**. I enjoy understanding how applications model, store, and serve data, so my studies focus on Python, relational databases, and REST APIs.
 
-Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. No dia a dia, uso Linux, a linha de comando, Git e GitHub.
+At university, I designed the complete database for a hotel management system. I use Linux, the command line, Git, and GitHub every day.
 
-### 🛠️ Tecnologias
+### 🛠️ Tech stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,git,github,linux,bash,vscode&theme=dark" alt="Python, FastAPI, Django, PostgreSQL, Git, GitHub, Linux, Bash, VS Code" />
 </p>
 
-| Área | Tecnologias |
+| Area | Technologies |
 | :-- | :-- |
-| Linguagem | Python |
-| Frameworks (estudando) | FastAPI · Django |
-| Banco de dados | SQL · PostgreSQL · modelagem de dados (brModelo) |
-| Ferramentas | Git · GitHub · Linux · Bash · VS Code |
-| Também já usei | HTML · CSS · JavaScript |
+| Language | Python |
+| Frameworks (learning) | FastAPI · Django |
+| Databases | SQL · PostgreSQL · data modeling (brModelo) |
+| Tools | Git · GitHub · Linux · Bash · VS Code |
+| Also used | HTML · CSS · JavaScript |
 
-### 📂 Projetos
+### 📂 Projects
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Tech |
 | :-- | :-- | :-- |
-| **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
-| [Formulário de Contato](https://github.com/eumarllonlran/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlran.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
+| **Hotel management system database** *(academic, team project)* | End-to-end database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
+| [Contact Form](https://github.com/eumarllonlran/college-contact-form) | Accessible contact page with native validation, a phone mask, and automatic dark mode · [live demo](https://eumarllonlran.github.io/college-contact-form/) | HTML · CSS · JavaScript |
 
-Em breve, novos projetos de backend com Python (APIs REST com FastAPI e PostgreSQL) serão publicados aqui.
+Python backend projects (REST APIs with FastAPI and PostgreSQL) are coming soon.
 
-### 📌 Estudando agora
+### 📌 Currently
 
-- 🐍 Python: orientação a objetos, boas práticas e testes
-- ⚡ APIs REST com FastAPI e primeiros passos com Django
-- 🗄️ SQL e PostgreSQL: consultas, relacionamentos e modelagem
-- 🤝 Aberto a oportunidades de estágio em desenvolvimento backend
+- 🐍 Python: object-oriented programming, best practices, and testing
+- ⚡ REST APIs with FastAPI and first steps with Django
+- 🗄️ SQL and PostgreSQL: queries, relationships, and data modeling
+- 🤝 Open to backend development internship opportunities
 
-### 📫 Contato
+### 📫 Contact
 
 - LinkedIn: [linkedin.com/in/eumarllonlran0](https://www.linkedin.com/in/eumarllonlran0/)
-- E-mail: eumarllonlran03@gmail.com
+- Email: eumarllonlran03@gmail.com
