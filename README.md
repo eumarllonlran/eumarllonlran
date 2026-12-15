@@ -2,55 +2,58 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Aspiring+Python+Backend+Developer;Python+%C2%B7+SQL+%C2%B7+PostgreSQL+%C2%B7+Git;Learning+FastAPI+and+Django" alt="Aspiring Python Backend Developer · Python · SQL · PostgreSQL · Git" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=600&lines=Desenvolvedor+Backend+Java+em+Forma%C3%A7%C3%A3o;Java+%C2%B7+Spring+Boot+%C2%B7+Spring+Data+JPA;SQL+%C2%B7+PostgreSQL+%C2%B7+Git+%C2%B7+Docker" alt="Desenvolvedor Backend Java em Formação · Java · Spring Boot · Spring Data JPA · SQL · Git" />
 
-**Aspiring Python Backend Developer** · Software Engineering student at **UNIPÊ** · João Pessoa, PB, Brazil
+**Desenvolvedor Backend Java em Formação** · Estudante de Engenharia de Software na **UNIPÊ** · João Pessoa, PB
 
 <a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="mailto:eumarllonlran03@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 About me
+### 👨‍💻 Sobre mim
 
-I'm a Software Engineering student building a career in **backend development with Python**. I enjoy understanding how applications model, store, and serve data, so my studies focus on Python, relational databases, and REST APIs.
+Sou estudante de Engenharia de Software e estou construindo minha carreira em **desenvolvimento Backend com Java**. Meu foco é criar APIs REST com **Spring Boot**, modelar e persistir dados com **Spring Data JPA** e bancos relacionais, e escrever código limpo, testável e bem organizado em camadas.
 
-At university, I designed the complete database for a hotel management system. I use Linux, the command line, Git, and GitHub every day.
+Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. Uso Linux, Git e GitHub no dia a dia e registro toda a minha evolução em Java no repositório [estudos-java](https://github.com/eumarllonlran/estudos-java).
 
-### 🛠️ Tech stack
+### 🛠️ Tecnologias
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,git,github,linux,bash,vscode&theme=dark" alt="Python, FastAPI, Django, PostgreSQL, Git, GitHub, Linux, Bash, VS Code" />
+<img src="https://skillicons.dev/icons?i=java,spring,maven,postgres,docker,git,github,linux,idea&theme=dark" alt="Java, Spring, Maven, PostgreSQL, Docker, Git, GitHub, Linux, IntelliJ IDEA" />
 </p>
 
-| Area | Technologies |
+| Área | Tecnologias |
 | :-- | :-- |
-| Language | Python |
-| Frameworks (learning) | FastAPI · Django |
-| Databases | SQL · PostgreSQL · data modeling (brModelo) |
-| Tools | Git · GitHub · Linux · Bash · VS Code |
-| Also used | HTML · CSS · JavaScript |
+| Linguagem | Java · Programação Orientada a Objetos |
+| Frameworks | Spring Boot · Spring Web (APIs REST) · Spring Data JPA · Hibernate · Spring Security (JWT) |
+| Banco de dados | SQL · PostgreSQL · modelagem de dados (brModelo) |
+| Testes e build | JUnit · Mockito · Maven |
+| Ferramentas | Git · GitHub · Docker · Linux · IntelliJ IDEA |
+| Também já usei | HTML · CSS · JavaScript |
 
-### 📂 Projects
+### 📂 Projetos
 
-| Project | Description | Tech |
+| Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
-| **Hotel management system database** *(academic, team project)* | End-to-end database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
-| [Contact Form](https://github.com/eumarllonlran/college-contact-form) | Accessible contact page with native validation, a phone mask, and automatic dark mode · [live demo](https://eumarllonlran.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| [Estudos Java](https://github.com/eumarllonlran/estudos-java) | Trilha de estudos em Backend Java: fundamentos, Spring Boot, APIs REST, Spring Data JPA, testes e Docker, com anotações, exercícios e projetos | Java · Spring Boot · PostgreSQL · Maven |
+| **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
+| [Formulário de Contato](https://github.com/eumarllonlran/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlran.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
 
-Python backend projects (REST APIs with FastAPI and PostgreSQL) are coming soon.
+🚧 **Em construção:** API REST de gestão hoteleira com Spring Boot, Spring Data JPA, PostgreSQL e autenticação JWT.
 
-### 📌 Currently
+### 📌 Estudando agora
 
-- 🐍 Python: object-oriented programming, best practices, and testing
-- ⚡ REST APIs with FastAPI and first steps with Django
-- 🗄️ SQL and PostgreSQL: queries, relationships, and data modeling
-- 🤝 Open to backend development internship opportunities
+- ☕ Java: orientação a objetos, coleções, exceções e boas práticas
+- 🌱 Spring Boot: APIs REST, arquitetura em camadas, DTOs e Bean Validation
+- 🗄️ Spring Data JPA e PostgreSQL: entidades, relacionamentos e consultas
+- 🔐 Spring Security com JWT, testes com JUnit e Mockito e Docker
+- 🤝 Aberto a oportunidades de estágio em desenvolvimento Backend Java
 
-### 📫 Contact
+### 📫 Contato
 
 - LinkedIn: [linkedin.com/in/eumarllonlran0](https://www.linkedin.com/in/eumarllonlran0/)
-- Email: eumarllonlran03@gmail.com
+- E-mail: eumarllonlran03@gmail.com
