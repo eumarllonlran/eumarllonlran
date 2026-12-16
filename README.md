@@ -28,7 +28,7 @@ Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento d
 
 | Área | Tecnologias |
 | :-- | :-- |
-| Linguagem | Java · Programação Orientada a Objetos |
+| Linguagem | Java · Programação orientada a objetos (POO) |
 | Frameworks | Spring Boot · Spring Web (APIs REST) · Spring Data JPA · Hibernate · Spring Security (JWT) |
 | Banco de dados | SQL · PostgreSQL · modelagem de dados (brModelo) |
 | Testes e build | JUnit · Mockito · Maven |
