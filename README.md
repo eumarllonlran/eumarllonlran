@@ -2,65 +2,58 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=DevOps+Engineer+in+Progress;Linux+%C2%B7+Docker+%C2%B7+CI%2FCD+%C2%B7+Cloud+%C2%B7+IaC;Roadmap+%E2%86%92+DevSecOps+%26+Cloud+Security" alt="DevOps Engineer in Progress · Linux · Docker · CI/CD · Cloud · IaC · Roadmap to DevSecOps" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=600&lines=Desenvolvedor+Backend+Java+em+Forma%C3%A7%C3%A3o;Java+%C2%B7+Spring+Boot+%C2%B7+Spring+Data+JPA;SQL+%C2%B7+PostgreSQL+%C2%B7+Git+%C2%B7+Docker" alt="Desenvolvedor Backend Java em Formação · Java · Spring Boot · Spring Data JPA · SQL · Git" />
 
-**DevOps Engineer in Progress** · Target: **DevSecOps** · Software Engineering student at **UNIPÊ** · João Pessoa, Brazil
+**Desenvolvedor Backend Java em Formação** · Estudante de Engenharia de Software na **UNIPÊ** · João Pessoa, PB
 
 <a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Sobre mim
 
-I'm a Software Engineering student building my career in **DevOps Engineering**, with a structured specialization track toward **DevSecOps**. My focus is on **Linux systems**, **containerization**, **CI/CD automation**, **Infrastructure as Code (IaC)**, and embedding security throughout the software delivery lifecycle.
+Sou estudante de Engenharia de Software e estou construindo minha carreira em **desenvolvimento Backend com Java**. Meu foco é criar APIs REST com **Spring Boot**, modelar e persistir dados com **Spring Data JPA** e bancos relacionais, e escrever código limpo, testável e bem organizado em camadas.
 
-I bring a solid engineering foundation in **Java**, **SQL/PostgreSQL**, **Git**, and daily **Linux** usage—allowing me to bridge application development and infrastructure operations. I'm currently building reproducible environments, automated pipelines, and cloud-native labs while preparing to integrate shift-left security, container scanning, and hardening practices as my next stage.
+Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. Uso Linux, Git e GitHub no dia a dia e registro toda a minha evolução em Java no repositório [estudos-java](https://github.com/eumarllonlran/estudos-java).
 
-### 🛠️ Tech Stack & Specialization Track
+### 🛠️ Tecnologias
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,githubactions,docker,kubernetes,terraform,aws,nginx,prometheus,grafana,postgres,java&perline=7&theme=dark" alt="Linux, Bash, Git, GitHub, GitHub Actions, Docker, Kubernetes, Terraform, AWS, Nginx, Prometheus, Grafana, PostgreSQL, Java" />
+<img src="https://skillicons.dev/icons?i=java,spring,maven,postgres,docker,git,github,linux,idea&theme=dark" alt="Java, Spring, Maven, PostgreSQL, Docker, Git, GitHub, Linux, IntelliJ IDEA" />
 </p>
 
-| Domain | Technologies & Practices |
+| Área | Tecnologias |
 | :-- | :-- |
-| **OS & Scripting** | Linux (daily driver) · Bash / Shell Scripting · Python (automation) |
-| **Containers & Orchestration** | Docker · Docker Compose · Kubernetes (K8s) |
-| **CI/CD & Source Control** | Git · GitHub · GitHub Actions · Pipeline Automation |
-| **Cloud & Infrastructure as Code** | AWS · Terraform · Ansible |
-| **Networking & Web Servers** | Nginx · Reverse Proxy · TCP/IP · DNS · HTTP/HTTPS · TLS |
-| **Observability & Monitoring** | Prometheus · Grafana · Metrics & Logging |
-| **DevSecOps *(Target Specialization)*** | Shift-Left Security · Container Scanning (Trivy) · SAST / DAST · IaC Security · Secrets Management · Hardening · OWASP |
-| **Engineering Foundations** | Java · SQL · PostgreSQL · Data Modeling · HTML · CSS · JavaScript |
+| Linguagem | Java · Programação orientada a objetos (POO) |
+| Frameworks | Spring Boot · Spring Web (APIs REST) · Spring Data JPA · Hibernate · Spring Security (JWT) |
+| Banco de dados | SQL · PostgreSQL · modelagem de dados (brModelo) |
+| Testes e build | JUnit · Mockito · Maven |
+| Ferramentas | Git · GitHub · Docker · Linux · IntelliJ IDEA |
+| Também já usei | HTML · CSS · JavaScript |
 
-### 🧭 Roadmap: DevOps → DevSecOps
+### 📂 Projetos
 
-- **Phase 1 — Core DevOps *(Current Focus)*:** Linux administration & Bash scripting, networking fundamentals, Docker & Compose, CI/CD pipelines with GitHub Actions, AWS cloud fundamentals, Infrastructure as Code (Terraform & Ansible), Kubernetes, and observability (Prometheus & Grafana).
-- **Phase 2 — DevSecOps Specialization *(Next Stage)*:** Shift-left security in CI/CD pipelines, container & image vulnerability scanning (Trivy), SAST / DAST automation, IaC security scanning, secrets management, Linux & container hardening, and OWASP security best practices.
-
-### 📂 Projects & Foundations
-
-| Project | Description | Technologies |
+| Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
-| [Java Studies](https://github.com/eumarllonlran/java-studies) | Software engineering foundation repository with notes, exercises, and projects covering backend fundamentals, databases, and Dockerized setups | Java · PostgreSQL · Docker · Maven |
-| **Hotel Management System Database** *(academic, team project)* | Complete database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
-| [Contact Form](https://github.com/eumarllonlran/college-contact-form) | Accessible contact page with native validation, phone input mask, and automatic dark mode · [live demo](https://eumarllonlran.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| [Estudos Java](https://github.com/eumarllonlran/estudos-java) | Trilha de estudos em Backend Java: fundamentos, Spring Boot, APIs REST, Spring Data JPA, testes e Docker, com anotações, exercícios e projetos | Java · Spring Boot · PostgreSQL · Maven |
+| **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
+| [Formulário de Contato](https://github.com/eumarllonlran/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlran.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
 
-🔜 **Upcoming DevOps / DevSecOps Labs:** Containerized multi-service environments with Docker Compose & Nginx reverse proxy, automated CI/CD workflows with GitHub Actions and Trivy container scanning, and reproducible AWS infrastructure provisioned with Terraform.
+🔜 **Próximo projeto:** API REST de gestão hoteleira com Spring Boot, Spring Data JPA, PostgreSQL e autenticação JWT, planejada para a etapa de Backend da minha trilha.
 
-### 📌 Current Focus
+### 📌 Estudando agora
 
-- 🐧 Strengthening Linux system administration, networking (TCP/IP, DNS, HTTP/HTTPS, TLS), and Bash automation
-- 🐳 Building reproducible containerized applications with Docker, Docker Compose, and Nginx
-- ⚙️ Automating build, test, and security-check workflows with GitHub Actions
-- ☁️ Studying AWS cloud fundamentals and Infrastructure as Code with Terraform & Ansible
-- 🤝 Open to **DevOps / Cloud / Infrastructure** internship opportunities
+- ☕ Java: orientação a objetos, coleções, exceções e boas práticas
+- 🌱 Spring Boot: APIs REST, arquitetura em camadas, DTOs e Bean Validation
+- 🗄️ Spring Data JPA e PostgreSQL: entidades, relacionamentos e consultas
+- 🔐 Spring Security com JWT, testes com JUnit e Mockito e Docker
+- 🤝 Aberto a oportunidades de estágio em desenvolvimento Backend Java
 
-### 📫 Contact
+### 📫 Contato
 
 - LinkedIn: [linkedin.com/in/eumarllonlran0](https://www.linkedin.com/in/eumarllonlran0/)
-- Email: eumarllonlran0@gmail.com
+- E-mail: eumarllonlran0@gmail.com
