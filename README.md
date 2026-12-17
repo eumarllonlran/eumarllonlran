@@ -28,7 +28,7 @@ In college, I designed the complete database for a hotel management system. I us
 
 | Area | Technologies |
 | :-- | :-- |
-| Language | Java · Object-Oriented Programming |
+| Language | Java · Object-Oriented Programming (OOP) |
 | Frameworks | Spring Boot · Spring Web (REST APIs) · Spring Data JPA · Hibernate · Spring Security (JWT) |
 | Databases | SQL · PostgreSQL · Data Modeling (brModelo) |
 | Testing & Build | JUnit · Mockito · Maven |
@@ -43,7 +43,7 @@ In college, I designed the complete database for a hotel management system. I us
 | **Hotel Management System Database** *(academic, team project)* | Complete database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
 | [Contact Form](https://github.com/eumarllonlran/college-contact-form) | Accessible contact page with native validation, phone input mask, and automatic dark mode · [live demo](https://eumarllonlran.github.io/college-contact-form/) | HTML · CSS · JavaScript |
 
-🚧 **In progress:** Hotel management REST API with Spring Boot, Spring Data JPA, PostgreSQL, and JWT authentication.
+🔜 **Next project:** Hotel management REST API with Spring Boot, Spring Data JPA, PostgreSQL, and JWT authentication, planned for the Backend stage of my roadmap.
 
 ### 📌 Currently Learning
 
