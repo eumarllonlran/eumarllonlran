@@ -6,9 +6,9 @@
 
 **Java Backend Developer in Training** · Software Engineering student at **UNIPÊ** · João Pessoa, Brazil
 
-<a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/eumarllonlran?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://www.linkedin.com/in/marllonlran/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:marllonlrann@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/marllonlran?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
@@ -18,7 +18,7 @@
 
 I'm a Software Engineering student building my career in **Java Backend development**. My focus is on designing REST APIs with **Spring Boot**, modeling and persisting data with **Spring Data JPA** and relational databases, and writing clean, testable code organized in layers.
 
-In college, I designed the complete database for a hotel management system. I use Linux, Git, and GitHub every day, and I document my Java learning journey in the [java-studies](https://github.com/eumarllonlran/java-studies) repository.
+In college, I designed the complete database for a hotel management system. I use Linux, Git, and GitHub every day, and I document my Java learning journey in the [java-studies](https://github.com/marllonlran/java-studies) repository.
 
 ### 🛠️ Tech Stack
 
@@ -39,9 +39,9 @@ In college, I designed the complete database for a hotel management system. I us
 
 | Project | Description | Technologies |
 | :-- | :-- | :-- |
-| [Java Studies](https://github.com/eumarllonlran/java-studies) | Java Backend learning roadmap: fundamentals, Spring Boot, REST APIs, Spring Data JPA, testing, and Docker, with notes, exercises, and projects | Java · Spring Boot · PostgreSQL · Maven |
+| [Java Studies](https://github.com/marllonlran/java-studies) | Java Backend learning roadmap: fundamentals, Spring Boot, REST APIs, Spring Data JPA, testing, and Docker, with notes, exercises, and projects | Java · Spring Boot · PostgreSQL · Maven |
 | **Hotel Management System Database** *(academic, team project)* | Complete database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
-| [Contact Form](https://github.com/eumarllonlran/college-contact-form) | Accessible contact page with native validation, phone input mask, and automatic dark mode · [live demo](https://eumarllonlran.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| [Contact Form](https://github.com/marllonlran/college-contact-form) | Accessible contact page with native validation, phone input mask, and automatic dark mode · [live demo](https://marllonlran.github.io/college-contact-form/) | HTML · CSS · JavaScript |
 
 🔜 **Next project:** Hotel management REST API with Spring Boot, Spring Data JPA, PostgreSQL, and JWT authentication, planned for the Backend stage of my roadmap.
 
@@ -55,5 +55,5 @@ In college, I designed the complete database for a hotel management system. I us
 
 ### 📫 Contact
 
-- LinkedIn: [linkedin.com/in/eumarllonlran0](https://www.linkedin.com/in/eumarllonlran0/)
-- Email: eumarllonlran0@gmail.com
+- LinkedIn: [linkedin.com/in/marllonlran](https://www.linkedin.com/in/marllonlran/)
+- Email: marllonlrann@gmail.com
